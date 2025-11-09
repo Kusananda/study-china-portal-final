@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Profile - Study in China 2025</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================================
+     NAVIGATION BAR
+     ============================================ -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-icon">🎓</span>
+            <span class="logo-text">Study China 2025</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Universities</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="index.html#rankings">Rankings</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="dashboard.html" class="btn-login">Dashboard</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- ============================================
+     PAGE HEADER
+     ============================================ -->
+<section class="page-hero">
+    <div class="page-hero-content">
+        <h1 id="uni-name-header">University Profile</h1>
+        <p id="uni-location-header">Location</p>
+    </div>
+</section>
+
+<!-- ============================================
+     UNIVERSITY DETAILS SECTION
+     ============================================ -->
+<section class="uni-profile-section">
+    <div class="container">
+        
+        <!-- Header Info -->
+        <div class="uni-profile-header">
+            <div class="uni-profile-left">
+                <h1 id="uni-name-profile">University Name</h1>
+                <p id="uni-chinese-profile" class="uni-chinese-large"></p>
+                <div class="uni-profile-rating">
+                    <span id="uni-rating-profile">⭐⭐⭐⭐⭐</span>
+                    <span id="uni-score-profile">(4.8/5)</span>
+                </div>
+            </div>
+            <div class="uni-profile-right">
+                <button class="btn btn-primary btn-large" onclick="applyNow()">📝 Apply Now</button>
+                <button class="btn btn-secondary" onclick="saveUniProfile()">❤️ Save University</button>
+                <a id="uni-website-btn" href="#" target="_blank" class="btn btn-secondary">🌐 Official Website</a>
+            </div>
+        </div>
+        
+        <!-- Quick Facts -->
+        <div class="uni-profile-quick-facts">
+            <div class="quick-fact">
+                <h3>🏆 Ranking</h3>
+                <p id="uni-rank-profile">N/A</p>
+            </div>
+            <div class="quick-fact">
+                <h3>🌍 Global QS Rank</h3>
+                <p id="uni-qs-profile">N/A</p>
+            </div>
+            <div class="quick-fact">
+                <h3>💰 Tuition/Year</h3>
+                <p id="uni-tuition-profile">N/A</p>
+            </div>
+            <div class="quick-fact">
+                <h3>👥 International</h3>
+                <p id="uni-intl-profile">N/A</p>
+            </div>
+        </div>
+        
+        <!-- Detailed Information Tabs -->
+        <div class="uni-profile-tabs">
+            <div class="tab-buttons">
+                <button class="tab-btn active" onclick="switchTab('overview')">📋 Overview</button>
+                <button class="tab-btn" onclick="switchTab('programs')">🎓 Programs</button>
+                <button class="tab-btn" onclick="switchTab('admission')">📝 Admission</button>
+                <button class="tab-btn" onclick="switchTab('campus')">🏫 Campus Life</button>
+                <button class="tab-btn" onclick="switchTab('contacts')">📞 Contact</button>
+            </div>
+            
+            <!-- Overview Tab -->
+            <div id="overview" class="tab-content active">
+                <h2>About the University</h2>
+                <p id="uni-description">
+                    This is a leading research university in China known for excellence in education and research.
+                </p>
+                
+                <h3>Key Highlights</h3>
+                <ul id="uni-highlights">
+                    <li>World-class research facilities</li>
+                    <li>International collaboration partnerships</li>
+                    <li>Strong academic reputation</li>
+                    <li>Diverse student body</li>
+                </ul>
+                
+                <h3>Accreditations</h3>
+                <div class="accreditations">
+                    <span class="accred-badge">✓ QS Ranked</span>
+                    <span class="accred-badge">✓ ARWU Ranked</span>
+                    <span class="accred-badge">✓ THE Ranked</span>
+                </div>
+            </div>
+            
+            <!-- Programs Tab -->
+            <div id="programs" class="tab-content">
+                <h2>Study Programs</h2>
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <h3>Undergraduate Programs</h3>
+                        <p>Various UG programs in engineering, science, business, and humanities</p>
+                        <button class="btn btn-small" onclick="showMore('ug')">Learn More →</button>
+                    </div>
+                    <div class="program-card">
+                        <h3>Graduate Programs</h3>
+                        <p>Master's and PhD programs across multiple disciplines</p>
+                        <button class="btn btn-small" onclick="showMore('grad')">Learn More →</button>
+                    </div>
+                    <div class="program-card">
+                        <h3>Exchange Programs</h3>
+                        <p>Semester abroad and exchange opportunities</p>
+                        <button class="btn btn-small" onclick="showMore('exchange')">Learn More →</button>
+                    </div>
+                    <div class="program-card">
+                        <h3>Language Programs</h3>
+                        <p>Chinese language programs for international students</p>
+                        <button class="btn btn-small" onclick="showMore('language')">Learn More →</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Admission Tab -->
+            <div id="admission" class="tab-content">
+                <h2>Admission Requirements</h2>
+                
+                <div class="admission-box">
+                    <h3>🎓 Undergraduate Requirements</h3>
+                    <ul>
+                        <li>High School Diploma or equivalent</li>
+                        <li>English Language Proficiency (TOEFL/IELTS)</li>
+                        <li>GPA: Minimum 3.0/4.0</li>
+                        <li>Application Form</li>
+                        <li>Personal Statement</li>
+                    </ul>
+                </div>
+                
+                <div class="admission-box">
+                    <h3>📚 Graduate Requirements</h3>
+                    <ul>
+                        <li>Bachelor's Degree</li>
+                        <li>TOEFL (80+) or IELTS (6.5+)</li>
+                        <li>GRE/GMAT (for some programs)</li>
+                        <li>Academic Transcripts</li>
+                        <li>Recommendation Letters (2-3)</li>
+                        <li>Statement of Purpose</li>
+                    </ul>
+                </div>
+                
+                <div class="admission-box">
+                    <h3>📅 Application Timeline</h3>
+                    <p><strong>Spring Intake:</strong> October - December</p>
+                    <p><strong>Fall Intake:</strong> March - May</p>
+                </div>
+            </div>
+            
+            <!-- Campus Life Tab -->
+            <div id="campus" class="tab-content">
+                <h2>Campus Life</h2>
+                
+                <div class="campus-feature">
+                    <h3>🎭 Student Activities</h3>
+                    <p>Over 100 student clubs and organizations including sports, arts, culture, and academics.</p>
+                </div>
+                
+                <div class="campus-feature">
+                    <h3>🏠 Accommodation</h3>
+                    <p>On-campus dormitories available for international students with modern facilities and 24/7 security.</p>
+                </div>
+                
+                <div class="campus-feature">
+                    <h3>🍽️ Dining</h3>
+                    <p>Multiple cafeterias offering Chinese and international cuisine.</p>
+                </div>
+                
+                <div class="campus-feature">
+                    <h3>🏥 Health Services</h3>
+                    <p>On-campus medical center with English-speaking doctors.</p>
+                </div>
+                
+                <div class="campus-feature">
+                    <h3>📚 Library</h3>
+                    <p>Modern library with millions of books, journals, and digital resources.</p>
+                </div>
+            </div>
+            
+            <!-- Contacts Tab -->
+            <div id="contacts" class="tab-content">
+                <h2>Contact Information</h2>
+                
+                <div class="contact-info">
+                    <h3>International Students Office</h3>
+                    <p>📞 <strong>Phone:</strong> <span id="uni-phone">+86 XXX-XXXX-XXXX</span></p>
+                    <p>📧 <strong>Email:</strong> <a href="mailto:international@university.edu" id="uni-email">international@university.edu</a></p>
+                    <p>🌐 <strong>Website:</strong> <a href="#" id="uni-website-contact" target="_blank">www.university.edu</a></p>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Campus Address</h3>
+                    <p id="uni-address">University Campus, City, China</p>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Office Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                    <p>Saturday - Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="cta-section">
+            <h2>Ready to Apply?</h2>
+            <p>Take the next step in your education journey</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-large" onclick="applyNow()">📝 Start Application</button>
+                <a href="search.html" class="btn btn-secondary btn-large">← Back to Universities</a>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2025 Study in China Portal. All Rights Reserved. | Powered by Edu China Pro</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+    // Load university profile data on page load
+    window.addEventListener('load', function() {
+        loadUniversityProfile();
+    });
+</script>
+</body>
+</html>

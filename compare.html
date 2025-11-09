@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Universities - Study in China 2025</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================================
+     NAVIGATION BAR
+     ============================================ -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-icon">🎓</span>
+            <span class="logo-text">Study China 2025</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Universities</a></li>
+            <li><a href="compare.html" class="active">Compare</a></li>
+            <li><a href="index.html#rankings">Rankings</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="dashboard.html" class="btn-login">Dashboard</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- ============================================
+     PAGE HEADER
+     ============================================ -->
+<section class="page-hero">
+    <div class="page-hero-content">
+        <h1>Compare Universities</h1>
+        <p>Side-by-Side Comparison of Chinese Universities</p>
+    </div>
+</section>
+
+<!-- ============================================
+     COMPARISON SECTION
+     ============================================ -->
+<section class="comparison-section">
+    <div class="container">
+        <h2>Select Universities to Compare</h2>
+        
+        <!-- Selection Controls -->
+        <div class="compare-controls">
+            <div class="compare-select">
+                <label>University 1:</label>
+                <select id="uni1-select">
+                    <option value="">Select University</option>
+                    <option value="1">Tsinghua University</option>
+                    <option value="2">Peking University</option>
+                    <option value="3">Fudan University</option>
+                    <option value="4">Shanghai Jiao Tong</option>
+                    <option value="5">Wuhan University</option>
+                    <option value="6">Zhejiang University</option>
+                </select>
+            </div>
+            
+            <div class="compare-select">
+                <label>University 2:</label>
+                <select id="uni2-select">
+                    <option value="">Select University</option>
+                    <option value="1">Tsinghua University</option>
+                    <option value="2">Peking University</option>
+                    <option value="3">Fudan University</option>
+                    <option value="4">Shanghai Jiao Tong</option>
+                    <option value="5">Wuhan University</option>
+                    <option value="6">Zhejiang University</option>
+                </select>
+            </div>
+            
+            <div class="compare-select">
+                <label>University 3 (Optional):</label>
+                <select id="uni3-select">
+                    <option value="">Select University</option>
+                    <option value="1">Tsinghua University</option>
+                    <option value="2">Peking University</option>
+                    <option value="3">Fudan University</option>
+                    <option value="4">Shanghai Jiao Tong</option>
+                    <option value="5">Wuhan University</option>
+                    <option value="6">Zhejiang University</option>
+                </select>
+            </div>
+        </div>
+        
+        <!-- Compare Button -->
+        <div class="center-button">
+            <button class="btn btn-primary" onclick="compareUniversities()">Compare Selected →</button>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     COMPARISON TABLE
+     ============================================ -->
+<section class="comparison-table-section">
+    <div class="container">
+        <h2>Comparison Results</h2>
+        
+        <div class="comparison-table-wrapper">
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Criteria</th>
+                        <th id="uni1-name">Select University</th>
+                        <th id="uni2-name">Select University</th>
+                        <th id="uni3-name" style="display:none;">Select University</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Ranking</strong></td>
+                        <td id="uni1-rank">-</td>
+                        <td id="uni2-rank">-</td>
+                        <td id="uni3-rank" style="display:none;">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Location</strong></td>
+                        <td id="uni1-location">-</td>
+                        <td id="uni2-location">-</td>
+                        <td id="uni3-location" style="display:none;">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Annual Tuition</strong></td>
+                        <td id="uni1-tuition">-</td>
+                        <td id="uni2-tuition">-</td>
+                        <td id="uni3-tuition" style="display:none;">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>QS Ranking</strong></td>
+                        <td id="uni1-qs">-</td>
+                        <td id="uni2-qs">-</td>
+                        <td id="uni3-qs" style="display:none;">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>International Students</strong></td>
+                        <td id="uni1-intl">-</td>
+                        <td id="uni2-intl">-</td>
+                        <td id="uni3-intl" style="display:none;">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Rating</strong></td>
+                        <td id="uni1-rating">-</td>
+                        <td id="uni2-rating">-</td>
+                        <td id="uni3-rating" style="display:none;">-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2025 Study in China Portal. All Rights Reserved. | Powered by Edu China Pro</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study in China 2025 - Top 50 Universities</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ============================================
+     NAVIGATION BAR - Top menu of the website
+     ============================================ -->
+<nav class="navbar">
+    <div class="nav-container">
+        
+        <!-- Logo and website name on the left -->
+        <div class="logo">
+            <img src="images/educhinapro-logo.svg" alt="Edu China Pro Logo" class="logo-img">
+            <span class="logo-text">Edu China Pro</span>
+        </div>
+        
+        <!-- Menu items in the middle/right -->
+        <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="search.html">Universities</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="#rankings">Rankings</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="dashboard.html" class="btn-login">Dashboard</a></li>
+        </ul>
+        
+        <!-- Hamburger menu for mobile (hidden on desktop) -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- ============================================
+     HERO SECTION - Big banner at top
+     ============================================ -->
+<section class="hero">
+    <div class="hero-content">
+        <!-- Main heading -->
+        <h1>Study at China's Top 50 Universities</h1>
+        
+        <!-- Subheading -->
+        <p>Your Gateway to World-Class Education in the Heart of Asia</p>
+        
+        <!-- Two buttons for user action -->
+        <div class="hero-buttons">
+            <a href="search.html" class="btn btn-primary">Explore Universities</a>
+            <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     QUICK SEARCH SECTION - Filters for users
+     ============================================ -->
+<section class="quick-search">
+    <div class="container">
+        <!-- Section title -->
+        <h2>Find Your Perfect University</h2>
+        
+        <!-- Search filters grid -->
+        <div class="search-filters">
+            
+            <!-- Filter 1: Location -->
+            <div class="filter-group">
+                <label>📍 Location</label>
+                <select id="location-filter">
+                    <option>All Regions</option>
+                    <option>North China</option>
+                    <option>East China</option>
+                    <option>South China</option>
+                    <option>Central China</option>
+                    <option>Southwest China</option>
+                    <option>Northwest China</option>
+                    <option>Northeast China</option>
+                </select>
+            </div>
+            
+            <!-- Filter 2: Program type -->
+            <div class="filter-group">
+                <label>🎓 Program Type</label>
+                <select id="program-filter">
+                    <option>All Programs</option>
+                    <option>Engineering</option>
+                    <option>Business</option>
+                    <option>Medicine</option>
+                    <option>Arts & Sciences</option>
+                </select>
+            </div>
+            
+            <!-- Filter 3: Tuition range -->
+            <div class="filter-group">
+                <label>💰 Tuition Range</label>
+                <select id="tuition-filter">
+                    <option>All Ranges</option>
+                    <option>¥17K - ¥25K</option>
+                    <option>¥25K - ¥35K</option>
+                    <option>¥35K - ¥50K</option>
+                </select>
+            </div>
+            
+            <!-- Filter 4: Ranking -->
+            <div class="filter-group">
+                <label>⭐ Ranking</label>
+                <select id="ranking-filter">
+                    <option>All Rankings</option>
+                    <option>Top 10</option>
+                    <option>Top 25</option>
+                    <option>Top 50</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     STATISTICS SECTION - Key numbers
+     ============================================ -->
+<section class="stats">
+    <div class="container">
+        <!-- Stat card 1 -->
+        <div class="stat-card">
+            <h3>50</h3>
+            <p>Top Universities</p>
+        </div>
+        
+        <!-- Stat card 2 -->
+        <div class="stat-card">
+            <h3>¥17K - ¥50K</h3>
+            <p>Annual Tuition Range</p>
+        </div>
+        
+        <!-- Stat card 3 -->
+        <div class="stat-card">
+            <h3>100+</h3>
+            <p>Program Options</p>
+        </div>
+        
+        <!-- Stat card 4 -->
+        <div class="stat-card">
+            <h3>5,000+</h3>
+            <p>International Students Yearly</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     FOOTER - Bottom of the page
+
+<!-- ============================================
+     ABOUT SECTION - Why choose us
+     ============================================ -->
+<section class="about" id="about">
+    <div class="container">
+        <h2>Why Choose Edu China Pro?</h2>
+        
+        <div class="about-grid">
+            <div class="about-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Top Universities</h3>
+                <p>Access China's best 50 universities with world-class education and research facilities.</p>
+            </div>
+            
+            <div class="about-card">
+                <i class="fas fa-globe"></i>
+                <h3>Global Recognition</h3>
+                <p>Degrees recognized internationally, opening doors to careers worldwide.</p>
+            </div>
+            
+            <div class="about-card">
+                <i class="fas fa-money-bill-wave"></i>
+                <h3>Affordable Tuition</h3>
+                <p>Competitive tuition rates (¥17K - ¥50K annually) compared to Western universities.</p>
+            </div>
+            
+            <div class="about-card">
+                <i class="fas fa-handshake"></i>
+                <h3>Expert Guidance</h3>
+                <p>Our team provides personalized counseling and support throughout your journey.</p>
+            </div>
+            
+            <div class="about-card">
+                <i class="fas fa-book"></i>
+                <h3>100+ Programs</h3>
+                <p>Choose from diverse programs in Engineering, Business, Medicine, Arts & Sciences.</p>
+            </div>
+            
+            <div class="about-card">
+                <i class="fas fa-users"></i>
+                <h3>Vibrant Campus Life</h3>
+                <p>Connect with 5,000+ international students and experience rich cultural exchange.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ============================================
+     ABOUT SECTION - Why choose us
+     ============================================ -->
+<section class="about" id="about">
+    <div class="container">
+            <p>Your trusted guide to studying at China's top universities. We help international students find the perfect educational opportunity.</p>
+        </div>
+        
+        <!-- Footer section 2: Quick Links -->
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="search.html">Universities</a></li>
+                <li><a href="compare.html">Compare</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </div>
+        
+        <!-- Footer section 3: Contact Info -->
+        <div class="footer-section">
+            <h4>Contact Us</h4>
+            <ul class="contact-list">
+                <li>📧 <a href="mailto:info@educhinapro.com">info@educhinapro.com</a></li>
+                <li>📧 <a href="mailto:educhinapro2020@gmail.com">educhinapro2020@gmail.com</a></li>
+                <li>📱 <a href="tel:+8615213620160">+86 15213620160</a></li>
+                <li>💬 WhatsApp: +86 15213620160</li>
+                <li>🔐 WeChat: +86 15213620160</li>
+            </ul>
+        </div>
+        
+        <!-- Footer section 4: Social Media -->
+        <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61583342317872" target="_blank" rel="noopener noreferrer" title="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/educhinapro?igsh=MWpocnhseDJ3em80cA==" target="_blank" rel="noopener noreferrer" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/company/educhinapro/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://www.youtube.com/@educhinapro2020" target="_blank" rel="noopener noreferrer" title="YouTube">
+                    <i class="fab fa-youtube"></i>
+                <a href="https://www.tiktok.com/@educhinapro_?lang=en" target="_blank" rel="noopener noreferrer" title="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="https://wa.me/8615213620160" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer bottom -->
+    <div class="footer-bottom">
+        <p>&copy; 2025 Edu China Pro. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- ============================================
+     JAVASCRIPT - Link to our JavaScript file
+     ============================================ -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
